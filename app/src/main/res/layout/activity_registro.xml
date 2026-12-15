@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".RegistroActivity">
+
+    <LinearLayout style="@style/ContenidoPantalla">
+
+        <include layout="@layout/cabecera_formulario" />
+
+        <Space style="@style/EspacioFlexible" />
+
+        <TextView
+            style="@style/Titulo"
+            android:layout_marginTop="28dp"
+            android:text="@string/titulo_registro" />
+
+        <TextView
+            style="@style/Subtitulo"
+            android:layout_marginBottom="16dp"
+            android:text="@string/subtitulo_registro" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/campoNombre"
+            style="@style/CampoFormulario"
+            android:hint="@string/nombre"
+            app:startIconDrawable="@drawable/ic_usuario">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/nombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="name"
+                android:imeOptions="actionNext"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <include layout="@layout/campo_correo" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/campoContrasena"
+            style="@style/CampoFormulario"
+            android:hint="@string/contrasena"
+            app:endIconMode="password_toggle"
+            app:startIconDrawable="@drawable/ic_candado">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/contrasena"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="newPassword"
+                android:imeOptions="actionNext"
+                android:inputType="textPassword"
+                android:saveEnabled="false" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/campoConfirmacion"
+            style="@style/CampoFormulario"
+            android:hint="@string/confirmar_contrasena"
+            app:endIconMode="password_toggle"
+            app:startIconDrawable="@drawable/ic_candado">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/confirmacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="newPassword"
+                android:imeOptions="actionDone"
+                android:inputType="textPassword"
+                android:saveEnabled="false" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonCrearCuenta"
+            style="@style/BotonPrincipal"
+            android:layout_marginTop="28dp"
+            android:text="@string/crear_cuenta" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonInicioSesion"
+            style="@style/BotonCambiarFormulario"
+            android:text="@string/ir_a_sesion" />
+
+        <Space
+            style="@style/EspacioFlexible"
+            android:layout_weight="2" />
+    </LinearLayout>
+</ScrollView>

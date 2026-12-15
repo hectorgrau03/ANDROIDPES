@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name" translatable="false">ANDROIDPES</string>
+    <string name="bienvenida">¡Bienvenido!</string>
+    <string name="elige_acceso">Inicia sesión o crea una cuenta para empezar.</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="volver_inicio">Volver al inicio</string>
+    <string name="titulo_registro">Crea tu cuenta</string>
+    <string name="subtitulo_registro">Completa tus datos para registrarte.</string>
+    <string name="titulo_sesion">Inicia sesión</string>
+    <string name="subtitulo_sesion">Introduce tu correo y tu contraseña.</string>
+    <string name="nombre">Nombre</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="confirmar_contrasena">Confirmar contraseña</string>
+    <string name="ir_a_sesion">¿Ya tienes cuenta? <b>Inicia sesión</b></string>
+    <string name="ir_a_registro">¿No tienes cuenta? <b>Regístrate</b></string>
+    <string name="error_nombre">Escribe tu nombre.</string>
+    <string name="error_correo">Escribe un correo electrónico válido.</string>
+    <string name="error_contrasena">Escribe tu contraseña.</string>
+    <string name="error_falta_confirmacion">Vuelve a escribir tu contraseña.</string>
+    <string name="error_confirmacion">Las contraseñas no coinciden.</string>
+    <string name="datos_validados">Datos válidos. La conexión con el servidor está pendiente.</string>
+</resources>

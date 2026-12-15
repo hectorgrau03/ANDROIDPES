@@ -1,0 +1,11 @@
+<resources>
+    <color name="fondo">#161523</color>
+    <color name="superficie">#211F32</color>
+    <color name="texto">#F5F3FF</color>
+    <color name="texto_secundario">#C5C1D8</color>
+    <color name="primario">#BCB5FF</color>
+    <color name="sobre_primario">#282064</color>
+    <color name="borde_boton">#736CA2</color>
+    <color name="fondo_ilustracion">#302B50</color>
+    <color name="detalle_ilustracion">#A69BFA</color>
+</resources>

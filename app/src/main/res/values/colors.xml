@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo">#FAF9FF</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="texto">#201D38</color>
+    <color name="texto_secundario">#625F78</color>
+    <color name="primario">#5143D8</color>
+    <color name="sobre_primario">#FFFFFF</color>
+    <color name="borde_boton">#B7B0F0</color>
+    <color name="fondo_ilustracion">#EBE8FF</color>
+    <color name="detalle_ilustracion">#7168BC</color>
+</resources>

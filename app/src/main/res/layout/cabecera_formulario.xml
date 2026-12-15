@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="12dp">
+
+    <ImageButton
+        android:id="@+id/botonVolver"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="start|center_vertical"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/volver_inicio"
+        android:src="@drawable/ic_volver" />
+
+    <TextView
+        style="@style/Marca"
+        android:layout_marginStart="48dp"
+        android:layout_marginEnd="48dp" />
+</FrameLayout>
