@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">ANDROIDPES</string>
+    <string name="app_name" translatable="false">Lloga nit</string>
     <string name="bienvenida">¡Bienvenido!</string>
     <string name="elige_acceso">Inicia sesión o crea una cuenta para empezar.</string>
     <string name="iniciar_sesion">Iniciar sesión</string>

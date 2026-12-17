@@ -13,16 +13,6 @@
 
         <TextView style="@style/Marca" />
 
-        <Space style="@style/EspacioFlexible" />
-
-        <ImageView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:adjustViewBounds="true"
-            android:contentDescription="@null"
-            android:maxHeight="286dp"
-            android:src="@drawable/ilustracion_acceso" />
 
         <TextView
             style="@style/Titulo"
